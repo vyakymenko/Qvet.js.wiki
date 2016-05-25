@@ -4,6 +4,12 @@ What you can with Qvet:
  - Use all native toolbar actions and run them in your extensions.
  - Use interesting functionality for QlikView Extensions.
 
+## Important to know!
+
+> All native methods for QlikView have a $ symbol.
+
+> All non-native methods will not have a $.
+
 The Qvet API have 2 Parts:
 
 [Qvet Native API] - QlikView Extension Trickster native methods API.
