@@ -1,1 +1,0 @@
-Qvet NATIVE
