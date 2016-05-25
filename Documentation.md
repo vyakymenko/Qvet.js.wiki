@@ -1,4 +1,4 @@
-# API
+# Documentation
 The Qvet API have 2 Parts:
 
 [Qvet Native API] - QlikView Extension Trickster native methods API.
